@@ -5,7 +5,7 @@ User manual and installation instructions can be found [here](http://igm.univ-ml
 
 Code documentation can be found [here](http://igm.univ-mlv.fr/~pmorel/mspt/doc/html/index.html).
 
-To cite this work please refer here.
+To cite this work please refer [here](https://github.com/simulproton/mspt/wiki/MSPT-Publications).
 
 Currently compatible with Mac OS and Linux.
 
